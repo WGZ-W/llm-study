@@ -23,7 +23,15 @@
 - **深度学习基础**：神经网络、反向传播、CNN/RNN基础。
   - 推荐资源：李沐《动手学深度学习》，边学边写代码，非常扎实。
 
-minimind、happy-llm、
+
+
+---
+
+### Github Repo
+- minimind、
+- happy-llm、
+- llm-course、
+- LLMs-from-scratch
 
 ---
 
@@ -36,6 +44,8 @@ minimind、happy-llm、
 - 资源：CS224n（斯坦福NLP课程）的前几讲，或李沐的NLP相关视频。
 
 #### 2. Transformer —— 一切的基础
+
+
 - 把 **《Attention Is All You Need》** 论文读透，这是绝对的核心。
 - 逐个搞懂：Self-Attention 计算、Multi-Head Attention、Positional Encoding、残差连接与层归一化。
 - 动手：用 PyTorch 从零实现一个 mini-Transformer，并训练一个简单的翻译任务。
